@@ -1,7 +1,13 @@
+---
+title: "AIエージェントとスキル（調査ログ・下書き）"
+status: promoted
+promoted_to: /agents-and-skills
+promoted_at: null
+---
+
 # AIエージェントとスキル（調査ログ・下書き）
 
 - **調査日**: 2025-05-10
-- **ステータス**: 本番化完了
 - **調査動機**: Copilot CLI や Claude Code などのエージェントツールにおいて、「Agent」と「Skill」がどう区別され、どのようにツール連携（MCP等）と組み合わせて開発を効率化するかを整理したい。
 
 ---

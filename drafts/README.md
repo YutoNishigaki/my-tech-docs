@@ -14,10 +14,17 @@ VitePress の設定（`.vitepress/config.mts`）にて `srcExclude: ["drafts/**"
 
 1. **下書きを作成する**:
    - `drafts/template.md` をコピーして、新しい調査メモを作成します（例: `drafts/docker-rootless.md`）。
+   - frontmatter の `status` で管理状態を表します。
+     - `draft`: 調査・執筆中
+     - `ready`: 本番記事への昇華準備が完了
+     - `promoted`: 本番記事へ昇華済み
+   - `status: promoted` の場合は、`promoted_to` に本番記事のルート（例: `/docker-rootless`）を記録します。昇華日時が分からない既存ファイルでは、`promoted_at` は `null` のままで構いません。
    - 調べたリンク、コマンド履歴、未検証の挙動などを自由にメモします。
 2. **本番ページへ昇華する**:
+   - 昇華対象は `/promote-draft drafts/docker-rootless.md` のようにファイルを明示するか、frontmatter を `status: ready` にします。
    - 情報が整理できたら、見返しやすさを意識した構成にリファインしてルートディレクトリ（例: `/docker-rootless.md`）に配置します。
    - Copilot CLI スキル `/promote-draft` または Copilot 指示を活用して下書きを整形できます。
    - `.vitepress/config.mts` の `sidebar` / `nav` にリンクを追加します。
+   - 昇華に成功したら、下書きは調査ログとして残し、frontmatter を `status: promoted` に更新します。以後は通常の昇華対象から除外されます。
 3. **品質検証**:
    - `npm run docs:check` を実行して、リンク切れやビルドエラーがないか確認します。
