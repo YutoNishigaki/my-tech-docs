@@ -1,7 +1,7 @@
 /**
  * 以下の流れでドキュメント品質チェックを行う
  *
- * 1. ルート直下のMarkdownを捜索（サブディレクトリ対象外）
+ * 1. 本番対象のMarkdownを再帰的に捜索
  * 2. Markdownを検査
  *    メタデータがちゃんと定義されているか。リンクが正しいか。
  * 3. draftsの除外設定を確認
@@ -20,11 +20,32 @@ console.log("🔍 [Guardrail] Running technical docs quality checks...\n");
 
 let errors = [];
 
-// 1. Gather all production markdown files (root level .md files)
-const rootEntries = fs.readdirSync(rootDir, { withFileTypes: true });
-const productionMdFiles = rootEntries
-  .filter((entry) => entry.isFile() && entry.name.endsWith(".md"))
-  .map((entry) => entry.name);
+function collectProductionMarkdown(directory, baseDirectory = rootDir) {
+  const entries = fs.readdirSync(directory, { withFileTypes: true });
+  const files = [];
+
+  for (const entry of entries) {
+    if (
+      entry.name === "drafts" ||
+      entry.name === "node_modules" ||
+      entry.name.startsWith(".")
+    ) {
+      continue;
+    }
+
+    const entryPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...collectProductionMarkdown(entryPath, baseDirectory));
+    } else if (entry.isFile() && entry.name.endsWith(".md")) {
+      files.push(path.relative(baseDirectory, entryPath));
+    }
+  }
+
+  return files;
+}
+
+// 1. Gather all production markdown files, including category directories
+const productionMdFiles = collectProductionMarkdown(rootDir).sort();
 
 console.log(
   `📄 Found ${productionMdFiles.length} production markdown files:`,
@@ -74,8 +95,18 @@ if (fs.existsSync(configPath)) {
     const rawLink = linkMatch[1];
     if (rawLink === "/" || rawLink.startsWith("http")) continue;
 
-    // e.g. /agents-and-skills -> agents-and-skills.md
-    const targetFile = rawLink.replace(/^\//, "").split("#")[0] + ".md";
+    const linkPath = rawLink
+      .replace(/^\//, "")
+      .split("#")[0]
+      .split("?")[0];
+    const directFile = linkPath.endsWith("/")
+      ? path.join(linkPath, "index.md")
+      : `${linkPath}.md`;
+    const indexFile = path.join(linkPath, "index.md");
+    const targetFile = fs.existsSync(path.join(rootDir, directFile))
+      ? directFile
+      : indexFile;
+
     if (!fs.existsSync(path.join(rootDir, targetFile))) {
       errors.push(
         `.vitepress/config.mts: Link target does not exist: "${rawLink}" (expected "${targetFile}")`,

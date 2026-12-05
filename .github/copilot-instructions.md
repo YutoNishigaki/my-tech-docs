@@ -19,7 +19,7 @@
 
 ## アーキテクチャ
 
-- このリポジトリは VitePress のドキュメントサイトです。ルート直下の Markdown ファイルがページのソースで、ファイル名がルートになります（例: `api-examples.md` は `/api-examples`）。
+- このリポジトリは VitePress のドキュメントサイトです。技術記事は技術領域ごとのディレクトリに配置します。現在は `aidd/` と `aws/` を使用し、`aidd/agents-and-skills.md` は `/aidd/agents-and-skills` になります。ホームページと共通サンプルはルート直下に置きます。
 - `drafts/` は未公開の調査メモや下書きを置く専用ディレクトリです。`.vitepress/config.mts` の `srcExclude: ["drafts/**", "**/drafts/**"]` により、VitePress のビルドや本番公開から完全に除外されます。
 - `.vitepress/config.mts` がサイト設定の中心です。GitHub Pages 用の base path（`/my-tech-docs/`）を設定し、ローカル検索（MiniSearch）、目次（outline）、デフォルトテーマのナビゲーション、サイドバー、外部リンクを管理します。
 - `index.md` は VitePress のホームページ用 frontmatter でトップページを構成します。その他の Markdown ページでは通常の VitePress frontmatter を使い、`api-examples.md` のように Vue の `<script setup>` を含めることもできます。
@@ -28,7 +28,7 @@
 
 ## コンテンツと設定の規約
 
-- ドキュメントページを追加、改名、削除するときは、`.vitepress/config.mts` の `nav` と `sidebar`、および `index.md` のトップページ内リンクをページのルートに合わせて更新してください。
+- ドキュメントページを追加、改名、削除するときは、`.vitepress/config.mts` の `nav` と `sidebar`、該当カテゴリの `index.md`、および必要なトップページ内リンクをページのルートに合わせて更新してください。
 - 本番ページから `drafts/` ディレクトリ内のファイルへリンクを貼らないでください（`npm run docs:check` で検出・ブロックされます）。
 - `/markdown-examples` のような VitePress のルート相対リンクを使ってください。ビルド時に設定済みの GitHub Pages base path が適用されます。
 - ページ単位の VitePress オプションには YAML frontmatter を維持してください。`layout: home` はトップページだけに使い、通常の技術メモでは `outline: deep` を指定して見出し目次を右側に展開してください。

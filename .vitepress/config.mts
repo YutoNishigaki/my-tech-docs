@@ -25,16 +25,25 @@ export default defineConfig({
     },
     nav: [
       { text: "Home", link: "/" },
-      { text: "技術ノート", link: "/agents-and-skills" },
+      { text: "AIDD", link: "/aidd/" },
+      { text: "AWS", link: "/aws/" },
       { text: "Examples", link: "/markdown-examples" },
     ],
 
     sidebar: [
       {
-        text: "技術ノート",
+        text: "AIDD",
         items: [
-          { text: "エージェント・スキル設計ガイド", link: "/agents-and-skills" },
+          { text: "概要", link: "/aidd/" },
+          {
+            text: "エージェント・スキル設計ガイド",
+            link: "/aidd/agents-and-skills",
+          },
         ],
+      },
+      {
+        text: "AWS",
+        items: [{ text: "概要", link: "/aws/" }],
       },
       {
         text: "Examples",

@@ -22,7 +22,7 @@ VitePress の設定（`.vitepress/config.mts`）にて `srcExclude: ["drafts/**"
    - 調べたリンク、コマンド履歴、未検証の挙動などを自由にメモします。
 2. **本番ページへ昇華する**:
    - 昇華対象は `/promote-draft drafts/docker-rootless.md` のようにファイルを明示するか、frontmatter を `status: ready` にします。
-   - 情報が整理できたら、見返しやすさを意識した構成にリファインしてルートディレクトリ（例: `/docker-rootless.md`）に配置します。
+   - 情報が整理できたら、技術領域のディレクトリ（例: `aidd/`、`aws/`）へ見返しやすい構成で配置します。
    - Copilot CLI スキル `/promote-draft` または Copilot 指示を活用して下書きを整形できます。
    - `.vitepress/config.mts` の `sidebar` / `nav` にリンクを追加します。
    - 昇華に成功したら、下書きは調査ログとして残し、frontmatter を `status: promoted` に更新します。以後は通常の昇華対象から除外されます。

@@ -5,7 +5,7 @@ description: drafts ディレクトリ内の下書きメモを、見返しやす
 
 # Promote Draft to Production Tech Note
 
-このスキルは、`drafts/` 内の調査用下書きメモから、VitePress 本番向けの洗練された技術ドキュメント（ルート直下の `.md` ファイル）を生成・更新するための手順です。
+このスキルは、`drafts/` 内の調査用下書きメモから、VitePress 本番向けの洗練された技術ドキュメント（技術領域ごとのディレクトリ内の `.md` ファイル）を生成・更新するための手順です。
 
 ## 昇華対象の判定
 
@@ -41,7 +41,7 @@ promoted_at: null
   - 一次情報リンク
 
 ### 2. 本番ドキュメントの構造化
-以下の「見返しやすさ重視」テンプレートに従ってルート直下に `<topic-slug>.md` を作成する:
+以下の「見返しやすさ重視」テンプレートに従って `<category>/<topic-slug>.md` を作成する。カテゴリは既存の技術領域から選び、`aidd/` または `aws/` に該当しない場合は処理前にユーザーへ確認する:
 
 ```markdown
 ---
@@ -73,6 +73,7 @@ outline: deep
 
 ### 3. VitePress 設定の更新
 - `.vitepress/config.mts` の `themeConfig.sidebar`（および必要に応じて `nav`）に新ドキュメントのリンクを追加する。
+- 該当カテゴリの `index.md` に新ドキュメントへのリンクを追加する。
 - 既存のダブルクォートスタイルを維持する。
 
 ### 4. 品質検証（ガードレール）
@@ -84,7 +85,7 @@ outline: deep
 ### 5. 下書きの昇華状態を更新
 - 品質検証が成功した場合だけ、対象ファイルの frontmatter を次のように更新する:
   - `status: promoted`
-  - `promoted_to: /<topic-slug>`
+  - `promoted_to: /<category>/<topic-slug>`
   - `promoted_at: YYYY-MM-DD`（実際の昇華日）
 - 品質検証が失敗した場合は `status` を変更しない。失敗内容を修正して再検証する。
 - 下書き本文は調査ログとして残すが、通常の自動昇華対象から除外する。

@@ -1,7 +1,7 @@
 ---
 title: "AIエージェントとスキル（調査ログ・下書き）"
 status: promoted
-promoted_to: /agents-and-skills
+promoted_to: /aidd/agents-and-skills
 promoted_at: null
 ---
 

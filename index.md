@@ -8,17 +8,17 @@ hero:
   tagline: 調べた技術情報を素早く見返し、開発に活かすナレッジベース
   actions:
     - theme: brand
-      text: 技術ノートを読む
-      link: /agents-and-skills
+      text: AIDDの技術ノートを読む
+      link: /aidd/
     - theme: alt
-      text: Markdown Examples
-      link: /markdown-examples
+      text: AWSの技術ノートを見る
+      link: /aws/
 
 features:
   - title: 快適な下書き運用
     details: drafts/ ディレクトリで未完成のメモを安全に記録。本番サイトにはビルドされず安全に蓄積できます。
-  - title: AIエージェント & スキル連携
-    details: SKILL.md と Copilot 指示により、乱雑な下書きメモを構造化された見返しやすい技術ノートへ素早く昇華。
+  - title: 技術領域ごとの整理
+    details: AIDD、AWSなどの技術領域ごとに記事を分類し、関連する知識をひとつの入口から探せます。
   - title: 自動ガードレール & 高速検索
     details: Git pre-commit フックと VitePress ローカル検索で、常に壊れない・探しやすい環境を維持。
 ---
