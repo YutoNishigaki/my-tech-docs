@@ -16,6 +16,7 @@ Amazon Web Services（AWS）の設計・構築・運用で得た知見を、再�
 - Infrastructure as Codeとデプロイ
 - コスト最適化と運用監視
 
-::: info
-このカテゴリの個別記事は今後追加します。
-:::
+## 記事一覧
+
+- [AWSアカウントのDay 1対応ガイド](/aws/day1)
+  - MFA・rootユーザーの保護・CloudTrail・請求アラートを初日に設定するためのチェックリスト

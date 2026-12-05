@@ -1,12 +1,18 @@
 import { defineConfig } from "vitepress";
+import { withMermaid } from "vitepress-plugin-mermaid";
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default withMermaid(defineConfig({
   base: "/my-tech-docs/",
   title: "My Tech Docs",
   description: "My Tech Docs",
   srcExclude: ["drafts/**", "**/drafts/**"],
   lastUpdated: true,
+  vite: {
+    optimizeDeps: {
+      include: ["fastdom", "mermaid"],
+    },
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     search: {
@@ -43,7 +49,10 @@ export default defineConfig({
       },
       {
         text: "AWS",
-        items: [{ text: "概要", link: "/aws/" }],
+        items: [
+          { text: "概要", link: "/aws/" },
+          { text: "アカウントのDay 1対応", link: "/aws/day1" },
+        ],
       },
       {
         text: "Examples",
@@ -58,4 +67,4 @@ export default defineConfig({
       { icon: "github", link: "https://github.com/vuejs/vitepress" },
     ],
   },
-});
+}));
