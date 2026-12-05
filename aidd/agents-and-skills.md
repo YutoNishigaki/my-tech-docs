@@ -2,6 +2,12 @@
 title: AIエージェントとスキルの設計・活用ガイド
 description: 自律型AIエージェント、スキル（SKILL.md）、MCPツールの概念整理と、技術メモを体系化するための実践的ワークフロー
 outline: deep
+article: true
+date: 2026-12-06
+category: AIDD
+cover: /images/aidd-agents-cover.svg
+readingTime: 8
+excerpt: Agent・Skill・Toolの役割を整理し、散らかった調査メモを再利用できる技術ノートへ昇華する流れを解説します。
 ---
 
 # AIエージェントとスキルの設計・活用ガイド

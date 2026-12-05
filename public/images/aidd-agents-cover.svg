@@ -1,0 +1,17 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" rx="32" fill="#E8EBEC"/>
+  <circle cx="600" cy="338" r="134" fill="#4865B2"/>
+  <circle cx="600" cy="338" r="88" fill="#FFFFFF"/>
+  <path d="M600 285V391M547 338H653" stroke="#222222" stroke-width="18" stroke-linecap="round"/>
+  <path d="M466 338H250C195 338 151 294 151 239V188" stroke="#222222" stroke-width="10" stroke-linecap="round"/>
+  <path d="M734 338H950C1005 338 1049 382 1049 437V487" stroke="#222222" stroke-width="10" stroke-linecap="round"/>
+  <rect x="91" y="104" width="238" height="106" rx="28" fill="#FFFFFF"/>
+  <rect x="871" y="465" width="238" height="106" rx="28" fill="#FFFFFF"/>
+  <rect x="128" y="141" width="164" height="12" rx="6" fill="#4865B2"/>
+  <rect x="128" y="167" width="112" height="10" rx="5" fill="#C4C9CC"/>
+  <rect x="908" y="502" width="164" height="12" rx="6" fill="#4865B2"/>
+  <rect x="908" y="528" width="112" height="10" rx="5" fill="#C4C9CC"/>
+  <circle cx="151" cy="188" r="15" fill="#4865B2"/>
+  <circle cx="1049" cy="487" r="15" fill="#4865B2"/>
+  <text x="600" y="644" text-anchor="middle" fill="#5D6266" font-family="sans-serif" font-size="25" font-weight="600" letter-spacing="6">AGENT · SKILL · TOOL</text>
+</svg>

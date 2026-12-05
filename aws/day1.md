@@ -2,6 +2,12 @@
 title: AWSアカウントのDay 1対応
 description: 新規AWSアカウントの初日に行う認証、監査ログ、コスト監視の最小設定
 outline: deep
+article: true
+date: 2026-12-05
+category: AWS
+cover: /images/aws-day1-cover.svg
+readingTime: 7
+excerpt: MFA、CloudTrail、請求アラートを中心に、新しいAWSアカウントの初日に整えるガードレールをチェックリストでまとめました。
 ---
 
 # AWSアカウントのDay 1対応
