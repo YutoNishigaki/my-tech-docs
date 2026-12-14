@@ -1,8 +1,8 @@
 ---
 title: "TypeScript 7 の変更点メモ（下書き）"
-status: draft
-promoted_to: null
-promoted_at: null
+status: promoted
+promoted_to: /frontend/typescript-7
+promoted_at: 2026-12-14
 ---
 
 # TypeScript 7 の変更点メモ（下書き）
@@ -96,7 +96,7 @@ npm install -D typescript@rc
 - 未検証: 自分のプロジェクトでの実移行は未実施。`types` / `rootDir` の影響範囲は実測していない
 - 未確認: typescript-eslint が 7.1 の新 API に対応済みかどうか（調査時点では公式ブログに記載なし）
 - 未確認: 7.1 正式版の公開日。RC 公開時点の案内は「今後2週間以内」
-- 昇華時のカテゴリ未定。既存カテゴリは `aidd/` と `aws/` のみで、TypeScript 用の置き場をどうするか要判断
+- 昇華時のカテゴリは `frontend/` を新設して配置（2026-12-14決定）
 - 7.1 の distributive type parameter への厳格化で、型レベルのユーティリティに新規エラーが出る可能性あり。該当コードがあるかは未確認
 
 ## 5. 参考URL・引用元

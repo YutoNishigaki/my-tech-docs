@@ -108,6 +108,7 @@ export default withPwa(
         { text: "記事一覧", link: "/" },
         { text: "AIDD", link: "/aidd/" },
         { text: "AWS", link: "/aws/" },
+        { text: "Frontend", link: "/frontend/" },
       ],
 
       sidebar: [
@@ -126,6 +127,16 @@ export default withPwa(
           items: [
             { text: "概要", link: "/aws/" },
             { text: "アカウントのDay 1対応", link: "/aws/day1" },
+          ],
+        },
+        {
+          text: "Frontend",
+          items: [
+            { text: "概要", link: "/frontend/" },
+            {
+              text: "TypeScript 7の変更点と移行チェック",
+              link: "/frontend/typescript-7",
+            },
           ],
         },
         {

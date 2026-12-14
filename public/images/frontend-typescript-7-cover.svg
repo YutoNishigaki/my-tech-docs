@@ -1,0 +1,16 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" rx="32" fill="#E8EBEC"/>
+  <rect x="166" y="112" width="868" height="430" rx="34" fill="#FFFFFF"/>
+  <rect x="224" y="170" width="300" height="300" rx="24" fill="#3178C6"/>
+  <text x="474" y="442" font-family="Arial, Helvetica, sans-serif" font-size="120" font-weight="700" fill="#FFFFFF" text-anchor="end">TS</text>
+  <rect x="584" y="196" width="360" height="34" rx="17" fill="#222222"/>
+  <rect x="584" y="252" width="260" height="18" rx="9" fill="#C6CCCF"/>
+  <rect x="584" y="322" width="392" height="56" rx="18" fill="#F2F3F4"/>
+  <rect x="584" y="398" width="392" height="56" rx="18" fill="#F2F3F4"/>
+  <circle cx="628" cy="350" r="15" fill="#4865B2"/>
+  <path d="M621 350L626 355L636 343" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="628" cy="426" r="15" fill="#4865B2"/>
+  <path d="M621 426L626 431L636 419" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="664" y="343" width="260" height="13" rx="6.5" fill="#AEB6BA"/>
+  <rect x="664" y="419" width="200" height="13" rx="6.5" fill="#AEB6BA"/>
+</svg>
