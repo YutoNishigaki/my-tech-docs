@@ -120,6 +120,10 @@ export default withPwa(
               text: "エージェント・スキル設計ガイド",
               link: "/aidd/agents-and-skills",
             },
+            {
+              text: "デジタル庁ガイドブック第2章の実践整理",
+              link: "/aidd/digital-agency-ai-guidebook-practice",
+            },
           ],
         },
         {
