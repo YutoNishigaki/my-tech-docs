@@ -11,6 +11,7 @@ AIエージェント、スキル、MCPなどを活用し、設計・実装・検
 ## 技術ノート
 
 - [AIエージェントとスキルの設計・活用ガイド](/aidd/agents-and-skills)
+- [デジタル庁『AI駆動開発実践ガイドブック』第2章の実践整理](/aidd/digital-agency-ai-guidebook-practice)
 
 ## この領域で扱うテーマ
 
